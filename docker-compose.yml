@@ -1,0 +1,19 @@
+# Add this service next to Navidrome (same compose file or its own).
+# Replace /path/to/music with the HOST folder Navidrome uses as its music library.
+services:
+  podcast-fetcher:
+    image: python:3.13-alpine
+    container_name: podcast-fetcher
+    restart: unless-stopped
+    # user: "1000:1000"   # optional: match the owner of your music folder
+    environment:
+      KEEP: "5"            # episodes kept per show
+      INTERVAL: "21600"    # check feeds every 6 hours
+      TRASH_DAYS: "14"     # removed episodes stay in Podcasts/.trash this long
+      DRY_RUN: "1"         # start safe: logs removals without doing them. Set "0" once logs look right
+      TZ: Europe/Paris
+    volumes:
+      - ./fetch.py:/app/fetch.py:ro
+      - ./feeds.opml:/config/feeds.opml:ro
+      - /path/to/music/Podcasts:/music/Podcasts
+    command: sh -c "pip install -q --no-cache-dir mutagen && python -u /app/fetch.py"

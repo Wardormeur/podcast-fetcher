@@ -1,0 +1,13 @@
+{
+  // Navidrome smart playlist: unplayed podcast episodes, newest first.
+  // Put this file in the Podcasts folder of your music library.
+  "name": "Podcasts - unplayed",
+  "comment": "Episodes downloaded by podcast-fetcher that you have not played yet",
+  "all": [
+    {"contains": {"filepath": "Podcasts/"}},
+    {"is": {"playcount": 0}}
+  ],
+  "sort": "date",
+  "order": "desc",
+  "limit": 200
+}

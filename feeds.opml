@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Engineering podcasts</title>
+  </head>
+  <body>
+    <outline text="English">
+      <outline type="rss" text="Oxide and Friends" title="Oxide and Friends" xmlUrl="https://feeds.transistor.fm/oxide-and-friends"/>
+      <outline type="rss" text="Signals and Threads" title="Signals and Threads" xmlUrl="https://feeds.simplecast.com/L9810DOa"/>
+      <outline type="rss" text="CoRecursive" title="CoRecursive" xmlUrl="https://rss.libsyn.com/shows/112428/destinations/628353.xml"/>
+      <outline type="rss" text="Software Engineering Radio" title="Software Engineering Radio" xmlUrl="https://rss.libsyn.com/shows/21070/destinations/23379.xml"/>
+      <outline type="rss" text="The Pragmatic Engineer" title="The Pragmatic Engineer" xmlUrl="https://api.substack.com/feed/podcast/458709.rss"/>
+      <outline type="rss" text="The Changelog" title="The Changelog" xmlUrl="https://changelog.com/podcast/feed"/>
+      <outline type="rss" text="Software Engineering Daily" title="Software Engineering Daily" xmlUrl="https://softwareengineeringdaily.com/feed/podcast/"/>
+      <outline type="rss" text="Latent Space" title="Latent Space" xmlUrl="https://podcast.latent.space/feed.xml"/>
+      <outline type="rss" text="Syntax" title="Syntax" xmlUrl="https://feeds.megaphone.fm/FSI1483080183"/>
+      <outline type="rss" text="Talk Python To Me" title="Talk Python To Me" xmlUrl="https://talkpython.fm/episodes/rss"/>
+      <outline type="rss" text="Rustacean Station" title="Rustacean Station" xmlUrl="https://rustacean-station.org/podcast.rss"/>
+      <outline type="rss" text="Home Assistant Podcast" title="Home Assistant Podcast" xmlUrl="https://feeds.redcircle.com/f8fe71b6-911e-4abb-8fdc-cebda631a2da"/>
+    </outline>
+    <outline text="Français">
+      <outline type="rss" text="Les Cast Codeurs" title="Les Cast Codeurs" xmlUrl="https://rss.libsyn.com/shows/21419/destinations/24859.xml"/>
+      <outline type="rss" text="IFTTD - If This Then Dev" title="IFTTD - If This Then Dev" xmlUrl="https://feeds.audiomeans.fr/feed/03d88297-85c1-475f-a491-a6c7a443ffca.xml"/>
+      <outline type="rss" text="Artisan Développeur" title="Artisan Développeur" xmlUrl="https://feed.ausha.co/BxW2S9Mex0Vb"/>
+    </outline>
+  </body>
+</opml>
